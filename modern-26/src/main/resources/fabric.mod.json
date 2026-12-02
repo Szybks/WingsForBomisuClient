@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "wingsforbomisu_client",
+  "version": "${version}",
+  "name": "WingsForBomisu Client",
+  "description": "Ukrywa własne skrzydła WingsForBomisu wyłącznie w pierwszej osobie, zachowując ich widoczność w obu widokach F5.",
+  "authors": [
+    "Bomisu",
+    "Tadeusz Stagraczyński (Szybka)"
+  ],
+  "license": "All rights reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.bomisu.wings.client.WingsForBomisuClient"
+    ]
+  },
+  "mixins": [
+    "wingsforbomisu_client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": ">=26.1 <26.4-",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

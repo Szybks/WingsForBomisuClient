@@ -16,3 +16,9 @@ Opcjonalny mod Fabric dla graczy Bomisu. Ukrywa własne skrzydła w pierwszej os
 3. Na Bomisu załóż skrzydła w `/skrzydla`. Mod współpracuje z domyślną opcją w menu `/skrzydla metoda`.
 
 [Wszystkie wydania](https://github.com/Szybks/WingsForBomisuClient/releases)
+
+## Kod źródłowy i prawa
+
+Kod moda klienckiego jest publicznie dostępny do wglądu: [`legacy-1.21`](legacy-1.21) i [`modern-26`](modern-26). Projekt korzysta z JDK 25 i Gradle 9.7.1.
+
+© 2026 Tadeusz Stagraczyński (Szybka) · projekt serwera [Bomisu.pl](https://bomisu.pl/). Wszelkie prawa zastrzeżone. Przeczytaj [warunki udostępnienia](LICENSE.md).
